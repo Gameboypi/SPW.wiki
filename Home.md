@@ -1,5 +1,5 @@
 Welcome to the SPW wiki!
-### Parts list
+# Parts list
 | Part | Link | Quantity |
 | --- | --- | --- |
 | Raspberry Pi zero W |  | 1
