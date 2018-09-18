@@ -1,0 +1,1 @@
+[Gpio map](https://github.com/Gameboypi/SPW/blob/master/images/SPGPIO.jpg)
