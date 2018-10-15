@@ -21,4 +21,4 @@ Welcome to the SPW wiki!
 | Gameboy sp Speaker | [aliexpress](https://www.aliexpress.com/item/2Pcs-Audio-Replacement-Part-for-Nintendo-Gameboy-Advance-SP-For-GBA-SP-Speaker/32829196356.html?spm=2114.search0104.3.9.3a734e32mfVu0q&ws_ab_test=searchweb0_0,searchweb201602_4_10065_10068_10546_10059_10548_10696_100031_5017615_10084_10083_10103_451_10618_5017515_452_10307_5017415_5017715,searchweb201603_45,ppcSwitch_3&algo_expid=2f7e0a11-cf0a-4285-8400-63def6d02b26-1&algo_pvid=2f7e0a11-cf0a-4285-8400-63def6d02b26&transAbTest=ae803_1&priceBeautifyAB=0) | 1
 | RES 3.9 OHM 1% 1/8W 0805 `screen resistor` | [digikey](https://www.digikey.com/product-detail/en/stackpole-electronics-inc/RMCF0805FT3R90/RMCF0805FT3R90CT-ND/2418397) | 1
 
-#### Note: I do not deal with these sellers, it's just for describing things.
+#### *Note: I do not deal with these sellers, it's just for describing things.
